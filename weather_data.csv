@@ -1,0 +1,78 @@
+timestamp,city,forecast_date,temperature,temperature_min,temperature_max,condition,wind,humidity,pressure,visibility,dew_point,feels_like
+2026-05-04 20:38:24,Bulacan,2026-05-04,29.6 °C,27.0 °C,37.0 °C,Overcast,16.0 km/h,14% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:24,Bulacan,2026-05-05,29.6 °C,27.0 °C,35.2 °C,Dense drizzle,16.1 km/h,18% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:24,Bulacan,2026-05-06,29.6 °C,27.4 °C,35.7 °C,Light drizzle,12.8 km/h,20% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:24,Bulacan,2026-05-07,29.6 °C,26.7 °C,36.0 °C,Mainly clear,18.0 km/h,12% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:24,Bulacan,2026-05-08,29.6 °C,28.0 °C,35.2 °C,Light drizzle,6.8 km/h,80% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:24,Bulacan,2026-05-09,29.6 °C,28.0 °C,35.3 °C,Dense drizzle,9.0 km/h,43% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:24,Bulacan,2026-05-10,29.6 °C,27.2 °C,35.2 °C,Light drizzle,15.1 km/h,24% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:38,Bulacan,2026-05-04,29.6 °C,27.0 °C,37.0 °C,Overcast,16.0 km/h,14% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:38,Bulacan,2026-05-05,29.6 °C,27.0 °C,35.2 °C,Dense drizzle,16.1 km/h,18% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:38,Bulacan,2026-05-06,29.6 °C,27.4 °C,35.7 °C,Light drizzle,12.8 km/h,20% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:38,Bulacan,2026-05-07,29.6 °C,26.7 °C,36.0 °C,Mainly clear,18.0 km/h,12% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:38,Bulacan,2026-05-08,29.6 °C,28.0 °C,35.2 °C,Light drizzle,6.8 km/h,80% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:38,Bulacan,2026-05-09,29.6 °C,28.0 °C,35.3 °C,Dense drizzle,9.0 km/h,43% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:38,Bulacan,2026-05-10,29.6 °C,27.2 °C,35.2 °C,Light drizzle,15.1 km/h,24% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:52,Bulacan,2026-05-04,29.6 °C,27.0 °C,37.0 °C,Overcast,16.0 km/h,14% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:52,Bulacan,2026-05-05,29.6 °C,27.0 °C,35.2 °C,Dense drizzle,16.1 km/h,18% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:52,Bulacan,2026-05-06,29.6 °C,27.4 °C,35.7 °C,Light drizzle,12.8 km/h,20% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:52,Bulacan,2026-05-07,29.6 °C,26.7 °C,36.0 °C,Mainly clear,18.0 km/h,12% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:52,Bulacan,2026-05-08,29.6 °C,28.0 °C,35.2 °C,Light drizzle,6.8 km/h,80% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:52,Bulacan,2026-05-09,29.6 °C,28.0 °C,35.3 °C,Dense drizzle,9.0 km/h,43% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:38:52,Bulacan,2026-05-10,29.6 °C,27.2 °C,35.2 °C,Light drizzle,15.1 km/h,24% precip,1009.8 hPa,40700.0 m,21.1 °C,32.2 °C
+2026-05-04 20:49:29,Bulacan,2026-05-04,29.5 °C,27.0 °C,37.0 °C,Overcast,16.0 km/h,14% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:29,Bulacan,2026-05-05,29.5 °C,27.0 °C,35.2 °C,Dense drizzle,16.1 km/h,18% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:29,Bulacan,2026-05-06,29.5 °C,27.4 °C,35.7 °C,Light drizzle,12.8 km/h,20% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:29,Bulacan,2026-05-07,29.5 °C,26.7 °C,36.0 °C,Mainly clear,18.0 km/h,12% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:29,Bulacan,2026-05-08,29.5 °C,28.0 °C,35.2 °C,Light drizzle,6.8 km/h,80% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:29,Bulacan,2026-05-09,29.5 °C,28.0 °C,35.3 °C,Dense drizzle,9.0 km/h,43% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:29,Bulacan,2026-05-10,29.5 °C,27.2 °C,35.2 °C,Light drizzle,15.1 km/h,24% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:51,Bulacan,2026-05-04,29.5 °C,27.0 °C,37.0 °C,Overcast,16.0 km/h,14% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:51,Bulacan,2026-05-05,29.5 °C,27.0 °C,35.2 °C,Dense drizzle,16.1 km/h,18% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:51,Bulacan,2026-05-06,29.5 °C,27.4 °C,35.7 °C,Light drizzle,12.8 km/h,20% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:51,Bulacan,2026-05-07,29.5 °C,26.7 °C,36.0 °C,Mainly clear,18.0 km/h,12% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:51,Bulacan,2026-05-08,29.5 °C,28.0 °C,35.2 °C,Light drizzle,6.8 km/h,80% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:51,Bulacan,2026-05-09,29.5 °C,28.0 °C,35.3 °C,Dense drizzle,9.0 km/h,43% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:49:51,Bulacan,2026-05-10,29.5 °C,27.2 °C,35.2 °C,Light drizzle,15.1 km/h,24% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:51:47,Bulacan,2026-05-04,29.5 °C,27.0 °C,37.0 °C,Overcast,16.0 km/h,14% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:51:47,Bulacan,2026-05-05,29.5 °C,27.0 °C,35.2 °C,Dense drizzle,16.1 km/h,18% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:51:47,Bulacan,2026-05-06,29.5 °C,27.4 °C,35.7 °C,Light drizzle,12.8 km/h,20% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:51:47,Bulacan,2026-05-07,29.5 °C,26.7 °C,36.0 °C,Mainly clear,18.0 km/h,12% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:51:47,Bulacan,2026-05-08,29.5 °C,28.0 °C,35.2 °C,Light drizzle,6.8 km/h,80% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:51:47,Bulacan,2026-05-09,29.5 °C,28.0 °C,35.3 °C,Dense drizzle,9.0 km/h,43% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:51:47,Bulacan,2026-05-10,29.5 °C,27.2 °C,35.2 °C,Light drizzle,15.1 km/h,24% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:01,Bulacan,2026-05-04,29.5 °C,27.0 °C,37.0 °C,Overcast,16.0 km/h,14% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:01,Bulacan,2026-05-05,29.5 °C,27.0 °C,35.2 °C,Dense drizzle,16.1 km/h,18% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:01,Bulacan,2026-05-06,29.5 °C,27.4 °C,35.7 °C,Light drizzle,12.8 km/h,20% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:01,Bulacan,2026-05-07,29.5 °C,26.7 °C,36.0 °C,Mainly clear,18.0 km/h,12% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:01,Bulacan,2026-05-08,29.5 °C,28.0 °C,35.2 °C,Light drizzle,6.8 km/h,80% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:01,Bulacan,2026-05-09,29.5 °C,28.0 °C,35.3 °C,Dense drizzle,9.0 km/h,43% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:01,Bulacan,2026-05-10,29.5 °C,27.2 °C,35.2 °C,Light drizzle,15.1 km/h,24% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:18,Bulacan,2026-05-04,29.5 °C,27.0 °C,37.0 °C,Overcast,16.0 km/h,14% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:18,Bulacan,2026-05-05,29.5 °C,27.0 °C,35.2 °C,Dense drizzle,16.1 km/h,18% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:18,Bulacan,2026-05-06,29.5 °C,27.4 °C,35.7 °C,Light drizzle,12.8 km/h,20% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:18,Bulacan,2026-05-07,29.5 °C,26.7 °C,36.0 °C,Mainly clear,18.0 km/h,12% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:18,Bulacan,2026-05-08,29.5 °C,28.0 °C,35.2 °C,Light drizzle,6.8 km/h,80% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:18,Bulacan,2026-05-09,29.5 °C,28.0 °C,35.3 °C,Dense drizzle,9.0 km/h,43% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-04 20:52:18,Bulacan,2026-05-10,29.5 °C,27.2 °C,35.2 °C,Light drizzle,15.1 km/h,24% precip,1009.9 hPa,40700.0 m,21.2 °C,32.0 °C
+2026-05-05 00:40:57,Manila,2026-05-05,27.9 °C,26.9 °C,35.5 °C,Moderate drizzle,18.4 km/h,18% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:40:57,Manila,2026-05-06,27.9 °C,27.5 °C,35.2 °C,Light drizzle,10.9 km/h,16% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:40:57,Manila,2026-05-07,27.9 °C,26.9 °C,36.0 °C,Light drizzle,14.9 km/h,15% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:40:57,Manila,2026-05-08,27.9 °C,28.0 °C,34.8 °C,Overcast,7.1 km/h,51% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:40:57,Manila,2026-05-09,27.9 °C,27.8 °C,35.6 °C,Overcast,12.1 km/h,31% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:40:57,Manila,2026-05-10,27.9 °C,26.5 °C,35.0 °C,Light drizzle,15.1 km/h,25% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:40:57,Manila,2026-05-11,27.9 °C,28.2 °C,35.0 °C,Light drizzle,9.5 km/h,35% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:09,Manila,2026-05-05,27.9 °C,26.9 °C,35.5 °C,Moderate drizzle,18.4 km/h,18% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:09,Manila,2026-05-06,27.9 °C,27.5 °C,35.2 °C,Light drizzle,10.9 km/h,16% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:09,Manila,2026-05-07,27.9 °C,26.9 °C,36.0 °C,Light drizzle,14.9 km/h,15% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:09,Manila,2026-05-08,27.9 °C,28.0 °C,34.8 °C,Overcast,7.1 km/h,51% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:09,Manila,2026-05-09,27.9 °C,27.8 °C,35.6 °C,Overcast,12.1 km/h,31% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:09,Manila,2026-05-10,27.9 °C,26.5 °C,35.0 °C,Light drizzle,15.1 km/h,25% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:09,Manila,2026-05-11,27.9 °C,28.2 °C,35.0 °C,Light drizzle,9.5 km/h,35% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:23,Manila,2026-05-05,27.9 °C,26.9 °C,35.5 °C,Moderate drizzle,18.4 km/h,18% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:23,Manila,2026-05-06,27.9 °C,27.5 °C,35.2 °C,Light drizzle,10.9 km/h,16% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:23,Manila,2026-05-07,27.9 °C,26.9 °C,36.0 °C,Light drizzle,14.9 km/h,15% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:23,Manila,2026-05-08,27.9 °C,28.0 °C,34.8 °C,Overcast,7.1 km/h,51% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:23,Manila,2026-05-09,27.9 °C,27.8 °C,35.6 °C,Overcast,12.1 km/h,31% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:23,Manila,2026-05-10,27.9 °C,26.5 °C,35.0 °C,Light drizzle,15.1 km/h,25% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
+2026-05-05 00:41:23,Manila,2026-05-11,27.9 °C,28.2 °C,35.0 °C,Light drizzle,9.5 km/h,35% precip,1010.7 hPa,38380.0 m,21.5 °C,31.1 °C
